@@ -72,6 +72,9 @@ spec:
       {{- with .Values.runtimeClassName }}
       runtimeClassName: {{ . }}
       {{- end }}
+      {{- if hasKey .Values "terminationGracePeriodSeconds" }}
+      terminationGracePeriodSeconds: {{ .Values.terminationGracePeriodSeconds }}
+      {{- end }}
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}

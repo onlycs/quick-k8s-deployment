@@ -198,6 +198,11 @@
       "default": "",
       "description": "Optional RuntimeClass, such as nvidia."
     },
+    "terminationGracePeriodSeconds": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Optional time a pod gets to stop cleanly before it is killed (Kubernetes default: 30)."
+    },
     "imagePullSecrets": {
       "type": "array",
       "default": [],
